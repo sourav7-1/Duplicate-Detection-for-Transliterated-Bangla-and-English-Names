@@ -1,5 +1,7 @@
 # Duplicate Detection for Transliterated Bangla and English Names
 
+project live link -- https://namededup-web.onrender.com/
+
 A DBMS project that finds duplicate person records whose names are spelled differently
 because of transliteration: `Md. Abdur Rahman`, `Mohammad Abdul Rahman` and
 `Muhammad Abdur Rohman` are the same person. Everything runs inside **PostgreSQL** using
